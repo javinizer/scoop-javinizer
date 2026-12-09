@@ -1,12 +1,12 @@
 {
-    "version": "1.7.0",
+    "version": "1.8.0",
     "description": "JAV metadata scraper and organizer — desktop app (clickable GUI over the embedded API server and Web UI)",
     "homepage": "https://github.com/javinizer/javinizer-go",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/javinizer/javinizer-go/releases/download/v1.7.0/javinizer-desktop-windows-amd64.exe",
-            "hash": "58f5688c178a9ee9abcd5b950df4388ed3be0a08360d4155950600bfa24cd42f"
+            "url": "https://github.com/javinizer/javinizer-go/releases/download/v1.8.0/javinizer-desktop-windows-amd64.exe",
+            "hash": "ba06570f61f734da0ab5a19eae900b7907744512bbae30da6f8b1da18d753518"
         }
     },
     "bin": [
