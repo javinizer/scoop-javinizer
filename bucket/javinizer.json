@@ -1,12 +1,12 @@
 {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "description": "JAV metadata scraper and organizer (CLI, TUI, REST API, and web UI)",
     "homepage": "https://github.com/javinizer/javinizer-go",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/javinizer/javinizer-go/releases/download/v1.8.2/javinizer-windows-amd64.exe",
-            "hash": "0b5c5378215be44d70123705a2886432c6ecb79023b0f62a8916c5e4cd2a8130"
+            "url": "https://github.com/javinizer/javinizer-go/releases/download/v1.8.3/javinizer-windows-amd64.exe",
+            "hash": "89a18c996ddae6379a68d5aa96166a5826e79ce60bec24b34ffc6f6c93e9839b"
         }
     },
     "bin": [
